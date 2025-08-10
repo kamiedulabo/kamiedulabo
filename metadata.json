@@ -1,0 +1,6 @@
+{
+  "name": "テトリス：Falling Blocks Game",
+  "description": "A classic falling blocks game (like Tetris) built with React and TypeScript.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
